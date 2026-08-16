@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+       House       0.98      0.98      0.98       300
+        Tree       0.93      0.93      0.93       300
+         Sun       0.95      0.97      0.96       300
+    Umbrella       0.93      0.94      0.93       300
+     Bicycle       0.98      0.95      0.96       300
+
+    accuracy                           0.95      1500
+   macro avg       0.95      0.95      0.95      1500
+weighted avg       0.95      0.95      0.95      1500
